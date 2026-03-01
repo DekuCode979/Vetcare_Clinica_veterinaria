@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Clínica Veterinaria profesional. Consulta, cirugías y peluquería con atención de calidad. Animaciones AOS, carrusel de testimonios, modales y formulario con validación.">
+<title>Clínica Veterinaria 🐾</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target=".navbar">
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#"> VetCare</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+        <li class="nav-item"><a class="nav-link" href="#equipo">Equipo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="inicio" class="hero-section">
+  <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee" class="hero-img" alt="Veterinario con mascota">
+  <div class="hero-overlay text-center text-white">
+    <h1 class="display-4 fw-bold">Cuidamos a tu mejor amigo 🐶</h1>
+    <p class="lead">Atención veterinaria profesional con amor y dedicación.</p>
+    <a href="#contacto" class="btn btn-accent btn-lg mt-3 pulse-btn">Agendar Cita</a>
+  </div>
+</header>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Nuestros Servicios</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card service-card h-100 text-center">
+          <div class="img-container">
+            <img src="https://purina.com.do/sites/default/files/2022-10/purina-consulta-veterinaria-para-mascotas-lo-que-debes-saber.jpg" alt="Consulta">
+          </div>
+          <div class="card-body">
+            <i class="fas fa-stethoscope fa-2x mb-3 icon-service"></i>
+            <h5>Consulta General</h5>
+            <p>Evaluaciones completas y chequeos preventivos.</p>
+            <button class="btn btn-outline-primary w-100" data-bs-toggle="modal" data-bs-target="#modalConsulta">Más Información</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card service-card h-100 text-center">
+          <div class="img-container">
+            <img src="https://holavet.com.ar/wp-content/uploads/2022/04/close-up-on-veterinarian-taking-care-of-pet-1.webp" alt="Cirugías">
+          </div>
+          <div class="card-body">
+            <i class="fas fa-syringe fa-2x mb-3 icon-service"></i>
+            <h5>Cirugías</h5>
+            <p>Procedimientos seguros con tecnología avanzada.</p>
+            <button class="btn btn-outline-primary w-100" data-bs-toggle="modal" data-bs-target="#modalCirugia">Más Información</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card service-card h-100 text-center">
+          <div class="img-container">
+            <img src="https://neozoo.com.ar/wp-content/uploads/2023/06/Iconos-e-imagenes-09.png" alt="Peluquería">
+          </div>
+          <div class="card-body">
+            <i class="fas fa-cut fa-2x mb-3 icon-service"></i>
+            <h5>Peluquería</h5>
+            <p>Baño, corte y estética profesional.</p>
+            <button class="btn btn-outline-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPeluqueria">Más Información</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MODALES SERVICIOS -->
+<!-- Consulta -->
+<div class="modal fade" id="modalConsulta" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <h4>Consulta General</h4>
+      <p>Durante la consulta general, revisamos el estado de salud de tu mascota, realizamos análisis básicos, vacunación y recomendaciones preventivas. Nuestro proceso incluye historial clínico, exploración física y plan de seguimiento personalizado.</p>
+      <button class="btn btn-primary" data-bs-dismiss="modal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Cirugías -->
+<div class="modal fade" id="modalCirugia" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <h4>Cirugías</h4>
+      <p>Realizamos cirugías bajo estrictas normas de seguridad, anestesia controlada y monitoreo constante. Nuestro procedimiento incluye preparación preoperatoria, intervención quirúrgica con tecnología avanzada y cuidados postoperatorios detallados.</p>
+      <button class="btn btn-primary" data-bs-dismiss="modal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- Peluquería -->
+<div class="modal fade" id="modalPeluqueria" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <h4>Peluquería</h4>
+      <p>Ofrecemos baño, corte, cepillado y tratamientos estéticos. Cada sesión se realiza con productos seguros y atención personalizada, asegurando el bienestar físico y emocional de tu mascota.</p>
+      <button class="btn btn-primary" data-bs-dismiss="modal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- EQUIPO -->
+<section id="equipo" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="mb-5 fw-bold">Nuestro Equipo</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <img src="https://randomuser.me/api/portraits/women/45.jpg" class="team-img">
+        <h5 class="mt-3">Dra. Ana López</h5>
+        <p class="text-muted">Medicina General</p>
+        <p>Especialista en diagnóstico y prevención de enfermedades comunes en mascotas, con enfoque preventivo y personalizado.</p>
+      </div>
+
+      <div class="col-md-4">
+        <img src="https://randomuser.me/api/portraits/men/75.jpg" class="team-img">
+        <h5 class="mt-3">Dr. Carlos Méndez</h5>
+        <p class="text-muted">Cirugía Veterinaria</p>
+        <p>Experto en procedimientos quirúrgicos avanzados, con tecnología moderna y atención postoperatoria integral.</p>
+      </div>
+
+      <div class="col-md-4">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" class="team-img">
+        <h5 class="mt-3">Dra. Laura Gómez</h5>
+        <p class="text-muted">Estética Animal</p>
+        <p>Cuidado integral y bienestar a través de estética, peluquería y tratamientos personalizados para cada mascota.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Lo que dicen nuestros clientes</h2>
+
+    <div class="testimonial-wrapper position-relative">
+      <button id="prevBtn" class="carousel-btn left"><i class="fas fa-chevron-left"></i></button>
+      <div id="testimonialContainer" class="row g-4"></div>
+      <button id="nextBtn" class="carousel-btn right"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">Contacto</h2>
+    <div class="row g-4">
+
+      <div class="col-md-6">
+        <div class="card contact-card p-4 text-center">
+          <h3 class="fw-bold">📞 (809) 699-8096</h3>
+          <a href="tel:+18095551234" class="btn btn-primary mt-3 w-100">Llamar Ahora</a>
+          <a href="https://wa.me/18095551234" target="_blank" class="btn btn-success mt-3 w-100">
+            <i class="fab fa-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <form id="contactForm" class="p-4 shadow rounded bg-white">
+          <input type="text" class="form-control mb-3" id="nombre" placeholder="Nombre completo" required>
+          <input type="email" class="form-control mb-3" id="email" placeholder="Correo electrónico" required>
+          <textarea class="form-control mb-3" id="mensaje" rows="4" placeholder="Escribe tu mensaje" required></textarea>
+          <button type="submit" class="btn btn-accent w-100">Enviar Mensaje</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- MODAL CONFIRMACIÓN -->
+<div class="modal fade" id="confirmModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content text-center p-4">
+      <h4>📩 ¡Mensaje Preparado!</h4>
+      <p>Tu aplicación de correo se abrió correctamente. Nos pondremos en contacto contigo pronto.</p>
+      <button class="btn btn-primary" data-bs-dismiss="modal">Cerrar</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center text-white py-4">
+  <div class="container">
+    <div class="mb-3">
+      <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook fa-2x mx-2"></i></a>
+      <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram fa-2x mx-2"></i></a>
+      <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter fa-2x mx-2"></i></a>
+      <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin fa-2x mx-2"></i></a>
+    </div>
+    <p> Santo Domingo | 🕒 Lun-Sáb 8:00am - 6:00pm</p>
+    <p>&copy; 2026 VetCare</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
